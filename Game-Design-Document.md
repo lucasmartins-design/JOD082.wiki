@@ -1,6 +1,6 @@
 Visão Geral
 
--Um jogo de corrida , focado em como o player vai desenvolver suas habilidades com os poderes disponíveis in game , diversos estilos de veículos disponíveis para escolha 
+-Um jogo de corrida arcade , focado em como o player vai desenvolver suas habilidades com os poderes disponíveis in game , diversos estilos de veículos disponíveis para escolha 
 
 Plataforma
 
