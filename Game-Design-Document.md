@@ -8,5 +8,5 @@ Plataforma
 
 Estilo Visual
 
-
+Low poly , meio cartunesco
 
