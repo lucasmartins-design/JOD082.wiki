@@ -1,6 +1,6 @@
 Visão Geral
 
--Um jogo de corrida arcade , focado em como o player vai desenvolver suas habilidades com os poderes disponíveis in game , diversos estilos de veículos disponíveis para escolha 
+-Um jogo de corrida arcade , focado em como o player vai desenvolver suas habilidades com os poderes disponíveis in game, diversos estilos de veículos disponíveis para escolha 
 
 Plataforma
 
@@ -21,4 +21,11 @@ Menu do jogo - Novo jogo - tutorial
 Novo jogo- single game - o jogador escolherá o carro que ele vai correr
 No inicio do tutorial o jogador será ensinado a mecânica da corrida, em que ele utilizará a skill(de acordo com o carro escolhido)
 
-No jogo a Hud tem a vida, a velocidade, o tempo de corrida, a posição 
+No jogo a Hud tem a vida, a velocidade, o tempo de corrida, a posição, não diegética
+
+Os menus serão cartunesco com predominância de cores quentes vermelho com amarelo
+
+Game over screen - o piloto empurrando o carro
+
+O jogo será composto por duas pistas. 1 tutorial, 2 fase onde ocorrerá a corrida em que os players disputaram para saber qual deles será o vencedor. 
+    
