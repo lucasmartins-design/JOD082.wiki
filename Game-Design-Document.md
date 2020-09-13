@@ -28,4 +28,6 @@ Os menus serão cartunesco com predominância de cores quentes vermelho com amar
 Game over screen - o piloto empurrando o carro
 
 O jogo será composto por duas pistas. 1 tutorial, 2 fase onde ocorrerá a corrida em que os players disputaram para saber qual deles será o vencedor. 
+
+O primeiro mapa será composto de floresta com algumas casas com predominância de curvas acentuadas para intensificar as batalhas entre os player 
     
